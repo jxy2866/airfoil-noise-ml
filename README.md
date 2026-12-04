@@ -1,5 +1,7 @@
 # Airfoil Self-Noise Prediction with Machine Learning
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/jxy2866/airfoil-noise-ml/blob/main/airfoil_noise_ml.ipynb)
+
 NASA 무반향 풍동에서 측정한 NACA 0012 에어포일 자기소음 데이터로, 날개 형상과 유동 조건에서 소음(음압레벨, dB)을 예측하는 프로젝트.
 
 ## 동기
